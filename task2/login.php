@@ -57,7 +57,7 @@ require $root . '/includes/header.php';
     <div class="auth-card">
         <div class="card">
             <div class="card-title">Employee Login</div>
-            <div class="card-subtitle">Task 2 &mdash; Employee Portal</div>
+            <div class="card-subtitle">Employee Portal</div>
 
             <?php if ($success): ?>
                 <div class="alert alert-success"><?= htmlspecialchars($success) ?></div>

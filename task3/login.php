@@ -46,7 +46,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 $success     = flash('auth_success');
-$pageTitle   = 'Login — Multi-User Auth';
+$pageTitle   = 'Multi-User Auth';
 $bodyClass   = 'task3';
 $registerUrl = BASE_URL . '/task3/register.php';
 require $root . '/includes/header.php';
@@ -56,7 +56,7 @@ require $root . '/includes/header.php';
     <div class="auth-card">
         <div class="card">
             <div class="card-title">Login</div>
-            <div class="card-subtitle">Task 3 &mdash; Multi-User Auth &mdash; All roles login here</div>
+            <div class="card-subtitle">Multi-User Auth</div>
 
             <?php if ($success): ?>
                 <div class="alert alert-success"><?= htmlspecialchars($success) ?></div>

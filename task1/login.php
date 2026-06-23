@@ -47,7 +47,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 $success    = flash('auth_success');
-$pageTitle  = 'Student Login — Task 1';
+$pageTitle  = 'Student Login';
 $bodyClass  = 'task1';
 $registerUrl = BASE_URL . '/task1/register.php';
 require $root . '/includes/header.php';
@@ -57,7 +57,7 @@ require $root . '/includes/header.php';
     <div class="auth-card">
         <div class="card">
             <div class="card-title">Student Login</div>
-            <div class="card-subtitle">Task 1 &mdash; Student Portal</div>
+            <div class="card-subtitle">Student Portal</div>
 
             <?php if ($success): ?>
                 <div class="alert alert-success"><?= htmlspecialchars($success) ?></div>
